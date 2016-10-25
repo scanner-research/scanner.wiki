@@ -1,5 +1,3 @@
-# Building Scanner
-
 ## Dependencies
 
 You will need [OpenCV](https://github.com/opencv/opencv) (2.4.x or 3.x, 3.x preferred) built with [opencv_contrib](https://github.com/opencv/opencv_contrib/).
