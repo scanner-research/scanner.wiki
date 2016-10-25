@@ -1,4 +1,4 @@
-See [BUILD.md](https://github.com/apoms/scanner/blob/master/BUILD.md) for how to build Scanner.
+To build applications with Scanner, read through the following:
 
-See [TUTORIAL.md](https://github.com/apoms/scanner/blob/master/TUTORIAL.md) for a walkthrough on basic usage.
-
+1. [Building Scanner](../Building-Scanner)
+2. [Getting Started](../Getting-Started)
