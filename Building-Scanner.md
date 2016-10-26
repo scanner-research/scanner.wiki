@@ -2,14 +2,13 @@
 
 You will need [OpenCV](https://github.com/opencv/opencv) (2.4.x or 3.x, 3.x preferred) built with [opencv_contrib](https://github.com/opencv/opencv_contrib/).
 
-`ffmpeg` binary
-`libav*` of at least 3.x.x
 
 ### OS X Dependencies
 ```
 brew install openssl curl webp homebrew/science/opencv3 ffmpeg mpich
 ```
 ### Ubuntu Dependencies
+Ideally `libav*` of at least 3.x.x
 
 ```
 sudo apt-get install -y libopenssl-dev libcurl3-dev liblzma-dev libprotobuf-dev protobuf-compiler \
