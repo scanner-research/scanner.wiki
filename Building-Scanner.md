@@ -1,7 +1,6 @@
 ## Dependencies
 
-You will need [OpenCV](https://github.com/opencv/opencv) (2.4.x or 3.x, 3.x preferred) built with [opencv_contrib](https://github.com/opencv/opencv_contrib/).
-
+You will need [OpenCV](https://github.com/opencv/opencv) (2.4.x or 3.x, 3.x preferred) built with [opencv_contrib](https://github.com/opencv/opencv_contrib/) as well as [Caffe](http://caffe.berkeleyvision.org/).
 
 ### OS X Dependencies
 ```
@@ -11,7 +10,7 @@ brew install openssl curl webp homebrew/science/opencv3 ffmpeg mpich
 Ideally `libav*` of at least 3.x.x
 
 ```
-sudo apt-get install -y libopenssl-dev libcurl3-dev liblzma-dev libprotobuf-dev protobuf-compiler \
+sudo apt-get install -y libssl-dev libcurl3-dev liblzma-dev libprotobuf-dev protobuf-compiler \
      libeigen3-dev libgflags-dev libgoogle-glog-dev libatlas-base-dev libsuitesparse-dev \
      libx264-dev libavcodec-dev libavresample-dev libavformat-dev libavfilter-dev ffmpeg \
      libbpng-dev libjpeg-dev libbz2-dev cmake
