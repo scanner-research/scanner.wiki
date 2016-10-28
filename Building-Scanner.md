@@ -1,6 +1,6 @@
-## Dependencies
+## 1. Installing out-of-tree dependencies
 
-You will need [OpenCV](https://github.com/opencv/opencv) (2.4.x or 3.x, 3.x preferred) built with [opencv_contrib](https://github.com/opencv/opencv_contrib/) as well as [Caffe](http://caffe.berkeleyvision.org/).
+First, install the following dependencies via the appropriate package manager.
 
 ### OS X Dependencies
 ```
@@ -22,20 +22,43 @@ sudo apt-get install -y libssl-dev libcurl3-dev liblzma-dev libprotobuf-dev prot
 pip install numpy protobuf toml
 ```
 
-## Building the project
+### Manual install dependencies
+
+You will also (probably) need to manually install the following packages:
+
+* [OpenCV](https://github.com/opencv/opencv) (2.4.x or 3.x, 3.x preferred) built with [opencv_contrib](https://github.com/opencv/opencv_contrib/).
+* [Caffe](http://caffe.berkeleyvision.org/)
+
+## 2. Installing in-tree dependencies
+
+Next, you need to clone the repo:
 
 ```
 git clone https://github.com/apoms/scanner && cd scanner
+export SCANNER_DIR=`pwd`
+```
+
+Then to build the in-tree dependencies:
+
+```
 cd thirdparty && mkdir build && cd build
 cmake -D CMAKE_BUILD_TYPE=Release ..
 make -j
-cd ../..
+```
+
+## 3. Build the main project
+
+Lastly, we need to build the project proper.
+
+```
+cd $SCANNER_DIR
 mkdir build && cd build
 cmake -D PIPELINE_FILE=../scanner/pipelines/sample_pipeline.cpp ..
 make -j
 ```
+Once the project is built, head over to [Getting started](Getting-started) to learn how to use Scanner. 
 
-Once the project is built, head over to [TUTORIAL.md](https://github.com/apoms/scanner/blob/master/TUTORIAL.md).
+To build the Scanner results server/web UI (not necessary for primary functionality), continue on below.
 
 ## Building the results server
 Enable the CMake flag `-DBUILD_SERVER=ON`.
