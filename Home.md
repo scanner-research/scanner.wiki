@@ -1,4 +1,6 @@
-To start build applications with Scanner, read through the following:
+To quickly try out Scanner, take a look at our [quick start](https://github.com/apoms/scanner#quick-start).
+
+To start building your applications with Scanner, read through the following:
 
 1. [Building Scanner](Building-Scanner)
 2. [Getting started](Getting-started)
