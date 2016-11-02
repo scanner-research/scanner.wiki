@@ -1,8 +1,8 @@
-This assumes you have already built Scanner. See [BUILD.md](https://github.com/apoms/scanner/blob/master/BUILD.md) for instructions on doing so.
+This assumes you have already built Scanner. See [Building Scanner](Buliding-Scanner) for instructions on doing so.
 
 ## Setup
 
-Run `python scripts/setup.py` to configure Scanner for your machine. This creates a configuration file `~/.scanner.toml` used by default in all Scanner jobs.
+Run `python python/setup.py` to configure Scanner for your machine. This creates a configuration file `~/.scanner.toml` used by default in all Scanner jobs.
 
 ## Scanner server
 
@@ -40,7 +40,7 @@ Rm will remove an object with the given `name` of the given type, either a `job`
 
 ## Python interface
 
-The file `scripts/scanner.py` provides a `Scanner` class that lets you load raw byte buffers output from a Scanner job. For example, to load our `movieflow` job from earlier:
+The file `python/scanner.py` provides a `Scanner` class that lets you load raw byte buffers output from a Scanner job. For example, to load our `movieflow` job from earlier:
 
 ```python
 from scanner import Scanner
