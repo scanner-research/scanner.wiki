@@ -15,13 +15,14 @@ Ideally `libav*` of at least 3.x.x
 sudo apt-get install -y libssl-dev libcurl3-dev liblzma-dev libprotobuf-dev protobuf-compiler \
      libeigen3-dev libgflags-dev libgoogle-glog-dev libatlas-base-dev libsuitesparse-dev \
      libx264-dev libavcodec-dev libavresample-dev libavformat-dev libavfilter-dev ffmpeg \
-     libbpng-dev libjpeg-dev libbz2-dev cmake
+     libbpng-dev libjpeg-dev libbz2-dev libboost-all-dev cmake
 ```
 
 ### Python dependencies
 
 ```
-pip install numpy protobuf toml
+pip install numpy protobuf toml youtube-dl scipy scikit-learn scikit-image \
+    enum34 matplotlib
 ```
 
 ### Manual install dependencies
