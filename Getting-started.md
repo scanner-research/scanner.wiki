@@ -53,9 +53,7 @@ def load_opticalflow(buf, metadata)
     return np.frombuffer(buf, dtype=np.dtype(np.float32)) \
              .reshape((metadata.width, metadata.height, 2))
 
-for video in load_opticalflow('movieflow', 'movies'):
-    print("Processing {}".format(video['path']))
-    do_something_with_flow_vectors(video['buffers'])
+# TODO(wcrichto): update the rest of this example
 ```
 
 In this example, the `@db.loader` decorator takes a column name to load, e.g. `'opticalflow`', and a function that converts a single output and returns a Python-understandable data type. Here, the output of Scanner's optical flow component returns a `W x H x 2` matrix where `W x H` are the dimensions of the input video, and each pixel contains a 2-D vector corresponding to its velocity from the previous frame. We convert the raw bytes into a numpy matrix using `numpy.frombuffer`.
