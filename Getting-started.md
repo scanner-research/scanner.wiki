@@ -1,4 +1,4 @@
-This assumes you have already built Scanner. See [Building Scanner](Buliding-Scanner) for instructions on doing so.
+This assumes you have already built Scanner. See [Building Scanner](Building-Scanner) for instructions on doing so.
 
 ## Setup
 
