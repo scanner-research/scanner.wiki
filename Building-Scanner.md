@@ -5,13 +5,13 @@ To use Scanner, you either need to build it yourself or use one of our [Docker i
 First, install the following dependencies via the appropriate package manager.
 
 ### OS X Dependencies
-```
+```bash
 brew install openssl curl webp homebrew/science/opencv3 ffmpeg mpich
 ```
 ### Ubuntu Dependencies
 Ideally `libav*` of at least 3.x.x
 
-```
+```bash
 sudo apt-get install -y libssl-dev libcurl3-dev liblzma-dev libprotobuf-dev protobuf-compiler \
      libeigen3-dev libgflags-dev libgoogle-glog-dev libatlas-base-dev libsuitesparse-dev \
      libx264-dev libavcodec-dev libavresample-dev libavformat-dev libavfilter-dev ffmpeg \
@@ -20,7 +20,7 @@ sudo apt-get install -y libssl-dev libcurl3-dev liblzma-dev libprotobuf-dev prot
 
 ### Python dependencies
 
-```
+```bash
 pip install numpy protobuf toml youtube-dl scipy scikit-learn scikit-image \
     enum34 matplotlib
 ```
@@ -36,27 +36,27 @@ You will also (probably) need to manually install the following packages:
 
 Next, you need to clone the repo:
 
-```
+```bash
 git clone https://github.com/apoms/scanner && cd scanner
 export SCANNER_DIR=`pwd`
 ```
 
 Then to build the in-tree dependencies:
 
-```
+```bash
 cd thirdparty && mkdir build && cd build
 cmake -D CMAKE_BUILD_TYPE=Release ..
 make -j
 ```
 
-## 3. Build the main project
+## 3. Building the main project
 
 Lastly, we need to build the project proper.
 
-```
+```bash
 cd $SCANNER_DIR
 mkdir build && cd build
-cmake -D PIPELINE_FILE=../scanner/pipelines/sample_pipeline.cpp ..
+cmake -D PIPELINE_FILE=../scanner/pipelines/knn_pipeline.cpp ..
 make -j
 ```
 Once the project is built, head over to [Getting started](Getting-started) to learn how to use Scanner. 
