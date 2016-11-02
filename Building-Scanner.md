@@ -45,8 +45,7 @@ Then to build the in-tree dependencies:
 
 ```bash
 cd thirdparty && mkdir build && cd build
-cmake -D CMAKE_BUILD_TYPE=Release ..
-make -j
+cmake .. && make -j
 ```
 
 ## 3. Building the main project
