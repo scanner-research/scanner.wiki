@@ -1,10 +1,10 @@
 This assumes you have already built Scanner. See [Building Scanner](Building-Scanner) for instructions on doing so.
 
-## Setup
+## 1. Setup
 
 Run `python python/setup.py` to configure Scanner for your machine. This creates a configuration file `~/.scanner.toml` used by default in all Scanner jobs.
 
-## Scanner server
+## 2. Running the Scanner server
 
 Building Scanner produces one main executable `scanner_server` which manages data and executes queries. Scanner also comes with several Python scripts for managing configuration files and piping data in and out of Scanner.
 
@@ -38,7 +38,7 @@ To extract the results from the Scanner database, look at the Python documentati
 
 Rm will remove an object with the given `name` of the given type, either a `job` or a `dataset`, from the database. For example, if you run `rm job movieflow`, it will delete the results of the optical flow job we ran earlier.
 
-## Python interface
+## 3. Using the Python interface
 
 The file `python/scanner.py` provides a `Scanner` class that lets you load raw byte buffers output from a Scanner job. For example, to load our `movieflow` job from earlier:
 
@@ -62,13 +62,13 @@ In this example, the `@db.loader` decorator takes a column name to load, e.g. `'
 
 When you call the decorated function with a particular job name and dataset name, it fetches and decodes all the results in that column for that job on that dataset, shown in the for loop above.
 
-## Writing a pipeline
+## 4. Writing a pipeline
 
 Each Scanner job executes a pipeline, which is a sequence of _evaluators_. An evaluator is a stateful function that takes a batch of inputs and produces an output for every input. For example, Scanner comes with an `OpticalFlowEvaluator` that takes a sequence of images as input and outputs the flow betwen them. Scanner also has a `CaffeEvaluator` that evaluates a neural network on an image and an `EncoderEvalautor` that takes a batch of frames and encodes them into a single video file. In a pipeline, the output of one evaluator becomes the input to the next. For example, to blur faces in a video, your pipeline might be `{DecoderEvaluator, FaceFinderEvaluator, BoxBlurEvalautor, EncoderEvaluator}`.
 
 You can find some sample pipelines in `scanner/pipelines`. TODO: explain more
 
-## Writing an evaluator
+## 5. Writing an evaluator
 
 TODO: write this section
 
