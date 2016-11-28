@@ -10,7 +10,7 @@ Building Scanner produces one main executable `scanner_server` which manages dat
 
 ### Ingest
 ```bash
-./build/scanner_server ingest <datasetName> <path/to/videoFile.txt>
+./build/scanner_server ingest <video or image> <datasetName> <path/to/videoFile.txt>
 ```
 
 Ingest takes a newline-separated textfile list of images and videos and copies them into the Scanner database, creating a new dataset from the collection. For example, if you run `ingest movies videos.txt` where `videos.txt` has the format:
