@@ -1,0 +1,1 @@
+Auto-generated documentation for C++ and Python classes and methods is here: [https://scanner-research.github.io/scanner/annotated.html](https://scanner-research.github.io/scanner/annotated.html)
