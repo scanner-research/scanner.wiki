@@ -5,3 +5,5 @@ To get started with Scanner, begin by looking through the tutorial files in [`sc
 Once you're familiar with the basics, take a look through the other examples in the [`scanner/examples`](https://github.com/scanner-research/scanner/tree/master/examples) directory. We have Scanner examples for:
 * [Caffe](https://github.com/scanner-research/scanner/tree/master/examples/caffe)
 * Nothing else... FIXME
+
+For more API documentation, visit here: [Documentation](https://github.com/scanner-research/scanner/wiki/Documentation).
