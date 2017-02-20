@@ -1,4 +1,4 @@
-To use Scanner, you either need to build it yourself or use one of our [Docker images](https://hub.docker.com/r/wcrichto/scanner/). See the [Quick start](https://github.com/apoms/scanner#quick-start) for using Docker. Otherwise, follow the steps below to build from the project source.
+To use Scanner, you either need to build it yourself or use one of our [Docker images](https://hub.docker.com/r/scannerresearch/scanner/). See the [Quick start](https://github.com/scanner-research/scanner#quick-start) for using Docker. Otherwise, follow the steps below to build from the project source.
 
 ## 1. Installing out-of-tree dependencies
 
