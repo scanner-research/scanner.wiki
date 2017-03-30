@@ -1,4 +1,6 @@
-# 1. System overview
+For an interactive walkthrough of the Scanner API, [check out our IPython notebook](https://github.com/scanner-research/scanner/blob/master/examples/Walkthrough.ipynb). Continue below for a more in-depth discussion of the Scanner model and design.
+
+## 1. System overview
 
 To understand how Scanner supports efficient video analysis at scale, we will briefly explore its data model and computation model.
 
