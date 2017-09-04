@@ -9,7 +9,6 @@ Scanner requires the following packages:
 * [glog](https://github.com/google/glog) >= 0.3.0
 * [ffmpeg](http://ffmpeg.org/download.html) >= 3.0.2
 * [gRPC](https://github.com/grpc/grpc) 1.0.0
-* [aws-sdk-cpp](https://github.com/aws/aws-sdk-cpp) >= 1.0.71
 
 Scanner optionally requires:
 * [CUDA](https://developer.nvidia.com/cuda-downloads) >= 8.0
