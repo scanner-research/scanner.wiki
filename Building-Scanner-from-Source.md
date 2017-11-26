@@ -56,4 +56,4 @@ cd ${SCANNER_DIR} && mkdir build && cd build
 cmake -D BUILD_IMGPROC_OPS=ON ..
 make -j`nproc`
 ```
-Once the project is built, head over to [Getting started](Getting-started) to learn how to use Scanner. 
+Once the project is built, head over to [Running Scanner](https://github.com/scanner-research/scanner#running-scanner) to start processing some videos.
