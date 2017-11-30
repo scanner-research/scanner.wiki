@@ -8,7 +8,7 @@ Scanner requires the following packages:
 * [protobuf](https://github.com/google/protobuf) >= 3.0.0
 * [glog](https://github.com/google/glog) >= 0.3.0
 * [ffmpeg](http://ffmpeg.org/download.html) >= 3.0.2
-* [gRPC](https://github.com/grpc/grpc) 1.0.0
+* [gRPC](https://github.com/grpc/grpc) 1.7.2
 
 Scanner optionally requires:
 * [CUDA](https://developer.nvidia.com/cuda-downloads) >= 8.0
